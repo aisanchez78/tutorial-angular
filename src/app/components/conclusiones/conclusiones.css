@@ -1,0 +1,23 @@
+.tutorial-section { line-height: 1.6; color: #333; }
+h1 { color: #dd0031; border-bottom: 2px solid #dd0031; }
+h2 { color: #1976d2; margin-top: 25px; }
+
+ul { padding-left: 20px; }
+li { margin-bottom: 12px; }
+
+.highlight-box {
+  background-color: #e3f2fd;
+  border-left: 5px solid #1976d2;
+  padding: 20px;
+  margin: 30px 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.final-footer {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #888;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}

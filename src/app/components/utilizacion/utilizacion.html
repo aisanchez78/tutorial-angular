@@ -1,0 +1,42 @@
+<section class="tutorial-section">
+  <h1>4. Utilización: Visualización de Resultados</h1>
+  <p class="intro">
+    Una vez que hemos escrito nuestro código, Angular nos proporciona herramientas para compilar y visualizar los resultados en tiempo real.
+  </p>
+
+  <article>
+    <h2>1. Servidor de Desarrollo</h2>
+    <p>
+      La forma más común de utilizar Angular durante el desarrollo es mediante el servidor local. Este observa nuestros archivos y refresca el navegador automáticamente cada vez que guardamos un cambio.
+    </p>
+    <div class="command-box">
+      <code>ng serve --open</code>
+      <span class="comment"># El parámetro --open (o -o) abre el navegador automáticamente</span>
+    </div>
+  </article>
+
+  <article>
+    <h2>2. Visualización de la Interfaz</h2>
+    <p>
+      Por defecto, la aplicación se sirve en la dirección <strong>http://localhost:4200</strong>. En esta interfaz podemos comprobar:
+    </p>
+    <ul>
+      <li>La correcta renderización de los componentes.</li>
+      <li>El funcionamiento de las rutas (navegación).</li>
+      <li>Posibles errores de lógica en la consola del desarrollador (F12).</li>
+    </ul>
+  </article>
+
+  <article class="highlight-box">
+    <h2>3. Compilación para Producción</h2>
+    <p>
+      Cuando el tutorial está terminado y listo para ser entregado, debemos generar los archivos finales (HTML, CSS y JS "minificados") que subiremos a GitHub Pages:
+    </p>
+    <div class="command-box">
+      <code>ng build --configuration production</code>
+    </div>
+    <p>
+      Este comando crea una carpeta llamada <strong>dist/</strong>, que contiene la versión optimizada de nuestra web.
+    </p>
+  </article>
+</section>

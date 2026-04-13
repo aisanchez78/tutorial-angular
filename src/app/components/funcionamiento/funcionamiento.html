@@ -1,0 +1,42 @@
+<section class="tutorial-section">
+  <h1>5. Funcionamiento Interno del Framework</h1>
+  <p class="intro">
+    La arquitectura de Angular se basa en la modularidad. Cada funcionalidad se divide en <strong>Componentes</strong>, que actúan como piezas de un puzzle.
+  </p>
+
+  <article>
+    <h2>La Triada de un Componente</h2>
+    <p>
+      Como hemos visto durante el desarrollo de este tutorial, cada componente se compone de tres pilares fundamentales que trabajan en conjunto:
+    </p>
+    
+    <div class="file-grid">
+      <div class="file-card ts">
+        <h3>TypeScript (.ts)</h3>
+        <p>Es el cerebro. Aquí se define la lógica, las variables y las funciones. Utiliza decoradores como <code>@Component</code> para unir los otros archivos.</p>
+      </div>
+      <div class="file-card html">
+        <h3>HTML (.html)</h3>
+        <p>Es el esqueleto. Define qué verá el usuario. Utiliza la sintaxis de plantillas de Angular para mostrar datos dinámicos.</p>
+      </div>
+      <div class="file-card css">
+        <h3>CSS (.css)</h3>
+        <p>Es la piel. Define el estilo visual. Lo mejor es que el estilo es "encapsulado": solo afecta a este componente.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="highlight-box">
+    <h2>¿Cómo interactúan entre sí?</h2>
+    <p>
+      El archivo <strong>TypeScript</strong> exporta una Clase. Esta clase es referenciada por el sistema de <strong>Rutas</strong> (Routing) para decidir qué componente mostrar en el <code>&lt;router-outlet&gt;</code> dependiendo de la URL que el usuario visite.
+    </p>
+  </article>
+
+  <article>
+    <h2>Inyección y Ciclo de Vida</h2>
+    <p>
+      Angular se encarga de "instanciar" estos componentes cuando son necesarios y destruirlos cuando navegamos a otra sección, optimizando así el uso de la memoria del navegador.
+    </p>
+  </article>
+</section>

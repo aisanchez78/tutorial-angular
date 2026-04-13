@@ -1,0 +1,25 @@
+.welcome-container {
+  text-align: center;
+  padding-top: 50px;
+  color: #333;
+}
+
+h1 { color: #dd0031; font-size: 2.5rem; margin-bottom: 10px; }
+.subtitle { font-size: 1.2rem; color: #666; margin-bottom: 40px; }
+
+.card-intro {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.student-info {
+  border-top: 2px solid #eee;
+  display: inline-block;
+  padding-top: 20px;
+  color: #888;
+}

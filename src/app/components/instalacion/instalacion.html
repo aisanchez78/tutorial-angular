@@ -1,0 +1,49 @@
+<section class="tutorial-section">
+  <h1>2. Instalación y Configuración del Entorno</h1>
+  <p class="intro">
+    Para trabajar con Angular, es necesario preparar un entorno de desarrollo robusto. A continuación, se detallan los pasos y las herramientas críticas utilizadas en este proyecto.
+  </p>
+
+  <article>
+    <h2>Paso 1: Instalación de Node.js y npm</h2>
+    <p>
+      Angular requiere <strong>Node.js</strong> (versión LTS recomendada) para funcionar. Al instalar Node.js, se incluye automáticamente <strong>npm</strong> (Node Package Manager), que es el gestor de paquetes que usaremos para instalar el framework.
+    </p>
+    <div class="command-box">
+      <code>node -v</code><br>
+      <code>npm -v</code>
+      <span class="comment"># Comandos para verificar la instalación</span>
+    </div>
+  </article>
+
+  <article>
+    <h2>Paso 2: Angular CLI</h2>
+    <p>
+      La interfaz de línea de comandos (CLI) es la herramienta que nos permite crear, desarrollar y mantener aplicaciones de Angular directamente desde la terminal.
+    </p>
+    <div class="command-box">
+      <code>npm install -g @angular/cli</code>
+    </div>
+  </article>
+
+  <article class="warning-box">
+    <h2>Rutas Críticas y Variables de Entorno</h2>
+    <p><strong>¡Atención!</strong> Durante la instalación en Windows, es común enfrentar dos desafíos técnicos que deben documentarse:</p>
+    <ul>
+      <li>
+        <strong>Configuración del PATH:</strong> Si el comando <code>ng</code> no se reconoce, es necesario añadir la ruta de los binarios de npm (<code>%AppData%\npm</code>) a las Variables de Entorno del sistema.
+      </li>
+      <li>
+        <strong>Limitación de caracteres (MAX_PATH):</strong> Windows limita las rutas a 260 caracteres. En proyectos de Angular, debido a la profundidad de <code>node_modules</code>, se recomienda usar rutas cortas (ej. <code>C:\proyectos\</code>) y ejecutar:
+        <br><code>git config --global core.longpaths true</code>
+      </li>
+    </ul>
+  </article>
+
+  <article>
+    <h2>Paso 3: Visual Studio Code</h2>
+    <p>
+      Como editor de código, se ha utilizado <strong>VS Code</strong> por su excelente integración con TypeScript y su terminal integrada, que facilita la ejecución de comandos de Angular de forma fluida.
+    </p>
+  </article>
+</section>

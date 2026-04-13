@@ -1,0 +1,18 @@
+.tutorial-section { line-height: 1.6; color: #333; }
+h1 { color: #dd0031; border-bottom: 2px solid #dd0031; }
+h2 { color: #1976d2; margin-top: 25px; }
+
+.command-box {
+  background-color: #2d2d2d;
+  color: #fff;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 15px 0;
+}
+
+.highlight-box {
+  background-color: #fce4ec;
+  border-left: 5px solid #d81b60;
+  padding: 15px;
+  margin-top: 30px;
+}
